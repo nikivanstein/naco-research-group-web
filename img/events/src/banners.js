@@ -53,6 +53,7 @@ var BANNERS = {
     'genai-wcci2026': {conf: 'wcci2026', kicker: 'Special session', title: 'GenAI and Heuristic Optimization', sub: 'Generative AI for heuristic optimization', subWide: '', motif: 'network', seed: 13},
     'llmaad-wcci2026': {conf: 'wcci2026', kicker: 'Tutorial', title: 'LLM-driven Algorithm Design', sub: 'Automated algorithm design with\nlarge language models: EASE and LLaMEA', subWide: '', motif: 'tree', seed: 8},
     'genai-cec2027': {conf: 'cec2027', kicker: 'Special session', title: 'Real-World Applications', sub: 'of Combining Generative AI and\nEvolutionary Computation', motif: 'network', seed: 27, titleSize: 92, note: GENAI4EC},
+    'benchmarking-cec2027': {conf: 'cec2027', kicker: 'Tutorial', title: 'Benchmarking for Automated Algorithm Design', sub: 'Principles, Metrics and Hands-On\nPractice with BLADE', subWide: '', motif: 'curves', seed: 21, note: GENAI4EC},
     'sb-cec2025': {conf: 'cec2025', kicker: 'Tutorial', title: 'Structural Bias', sub: 'in Iterative Optimisation Heuristics', motif: 'scatter', seed: 3},
 
     // PPSN, FOGA
