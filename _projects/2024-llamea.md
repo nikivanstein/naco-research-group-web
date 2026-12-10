@@ -94,6 +94,10 @@ publications:
   url: https://arxiv.org/abs/2603.02792
   image: /img/llamea/llamea-priors-final.png
   group: Benchmarking & analysis
+- title: 'LLM-OpBench: Efficient Benchmarking and Selection of LLM Operators for Automated Algorithm Design'
+  url: https://arxiv.org/abs/2612.11438
+  image: /img/llamea/llamea-opbench.png
+  group: Benchmarking & analysis
 - title: Optimizing Photonic Structures with Large Language Model Driven Algorithm Discovery
   url: https://dl.acm.org/doi/10.1145/3712255.3734288
   image: /img/llamea/llamea8-optics.png
