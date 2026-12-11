@@ -32,4 +32,5 @@ different LLMs and search methods, and logs every generated algorithm.
 The final validation of generated algorithms is done with
 [IOHexperimenter](../iohexperimenter/), and the built-in analysis tools show
 convergence, code evolution and behaviour of the design process. An online
-leaderboard compares methods across tasks.
+leaderboard compares methods across tasks; all of its runs and generated
+algorithms are available as the [BLADE leaderboard data](../blade-leaderboard-data/) set.

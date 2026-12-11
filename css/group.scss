@@ -1817,3 +1817,6 @@ a.person-tile:hover, a.person-tile:focus {
 @media (prefers-reduced-motion: reduce) {
     .sw-card:hover .sw-logo--card img { transform: none; }
 }
+
+.sw-card__badge { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.sw-download { margin: 0; font-weight: 600; word-break: break-all; }

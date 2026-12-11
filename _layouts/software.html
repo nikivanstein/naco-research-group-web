@@ -18,7 +18,7 @@ related papers, and the related research projects and other packages.
                 <p class="project-page__lead">{{ page.description | markdownify | strip_html | strip }}</p>
             {% endif %}
             <div class="project-facts__links">
-                {% if page.repo %}<a class="btn btn-naco btn-sm" href="{{ page.repo }}" target="_blank" rel="noopener">{% if page.repo contains "github.com" %}GitHub{% else %}Repository{% endif %} &nearr;</a>{% endif %}
+                {% if page.repo %}<a class="btn btn-naco btn-sm" href="{{ page.repo }}" target="_blank" rel="noopener">{% if page.repo_label %}{{ page.repo_label }}{% elsif page.repo contains "github.com" %}GitHub{% else %}Repository{% endif %} &nearr;</a>{% endif %}
                 {% if page.docs %}<a class="btn btn-naco-outline btn-sm" href="{{ page.docs }}" target="_blank" rel="noopener">Documentation &nearr;</a>{% endif %}
                 {% if page.website %}<a class="btn btn-naco-outline btn-sm" href="{{ page.website }}" target="_blank" rel="noopener">{{ page.website_label | default: "Website" }} &nearr;</a>{% endif %}
                 {% if page.pypi %}<a class="btn btn-naco-outline btn-sm" href="{{ page.pypi }}" target="_blank" rel="noopener">PyPI &nearr;</a>{% endif %}
@@ -47,8 +47,13 @@ related papers, and the related research projects and other packages.
         <aside class="project-facts" aria-label="Package facts">
             {% if page.install %}
                 <div>
-                    <h2 class="project-facts__label">Get started</h2>
-                    <pre class="sw-install"><code>{{ page.install | escape }}</code></pre>
+                    {% if page.kind == "dataset" %}
+                        <h2 class="project-facts__label">{{ page.install_label | default: "Download" }}</h2>
+                        <p class="sw-download"><a href="{{ page.install }}" target="_blank" rel="noopener">{{ page.install | remove: "https://" }} &nearr;</a></p>
+                    {% else %}
+                        <h2 class="project-facts__label">Get started</h2>
+                        <pre class="sw-install"><code>{{ page.install | escape }}</code></pre>
+                    {% endif %}
                 </div>
             {% endif %}
 
