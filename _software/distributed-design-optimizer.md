@@ -10,7 +10,7 @@ language: Python
 license: LGPL-3.0
 repo: https://github.com/SebastianEllmaier/DistributedDesignOptimizer
 docs: https://sebastianellmaier.github.io/DistributedDesignOptimizer/
-people: [ellmaier, stein, kononova]
+people: [ellmaier, kononova]
 topics: [meta]
 projects: [2024-vehicle-design]
 papers:

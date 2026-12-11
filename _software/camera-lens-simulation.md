@@ -10,7 +10,7 @@ language: Python (JAX)
 license: MIT
 install: pip install -e .
 repo: https://github.com/nikivanstein/CameraLensSimulation
-people: [antonov]
+people: [antonov, stein, kononova]
 topics: [meta]
 projects: [2022-lens-design, 2026-ai4optics]
 papers:

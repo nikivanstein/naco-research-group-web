@@ -10,7 +10,7 @@ logo_bg: "#e7eef5"
 language: Go
 install: git clone https://github.com/XAI-liacs/BLADE_db
 repo: https://github.com/XAI-liacs/BLADE_db
-people: [shahane]
+people: [shahane, stein]
 topics: [genai, bench]
 projects: [2024-llamea]
 ---
