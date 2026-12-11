@@ -1,6 +1,6 @@
 ---
 title: GSAreport
-order: 8
+order: 12
 kind: tool
 description: |
   Easy-to-use global sensitivity analysis reports: variance-, density- and model-based methods in one interactive report.

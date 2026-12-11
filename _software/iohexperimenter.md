@@ -1,6 +1,6 @@
 ---
 title: IOHexperimenter
-order: 4
+order: 5
 kind: benchmark
 description: |
   Benchmarking platform for iterative optimisation heuristics, with standard problem suites and detailed logging.

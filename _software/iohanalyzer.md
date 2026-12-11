@@ -1,6 +1,6 @@
 ---
 title: IOHanalyzer
-order: 5
+order: 7
 kind: tool
 description: |
   Interactive performance analysis of iterative optimisation heuristics, as an R package and a free web service.

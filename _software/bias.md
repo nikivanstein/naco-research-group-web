@@ -1,6 +1,6 @@
 ---
 title: BIAS toolbox
-order: 7
+order: 11
 kind: tool
 description: |
   Detects and explains structural bias in continuous optimisation algorithms, with a deep-learning extension (Deep-BIAS).

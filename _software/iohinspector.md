@@ -1,6 +1,6 @@
 ---
 title: IOHinspector
-order: 6
+order: 8
 kind: tool
 description: |
   Python library to load, convert and analyse benchmark data of optimisation heuristics, from the logs to the figure.

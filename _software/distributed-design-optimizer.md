@@ -1,6 +1,6 @@
 ---
 title: DistributedDesignOptimizer
-order: 11
+order: 15
 kind: library
 description: |
   Modular Python framework to set up, execute and process distributed optimisation for multidisciplinary engineering design.

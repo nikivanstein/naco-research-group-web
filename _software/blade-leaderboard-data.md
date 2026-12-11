@@ -1,6 +1,6 @@
 ---
 title: BLADE leaderboard data
-order: 12
+order: 4
 kind: dataset
 description: |
   Raw data behind the BLADE leaderboard: 3,250 runs and 637,583 LLM-generated algorithms from nine automated algorithm design methods and two LLMs.

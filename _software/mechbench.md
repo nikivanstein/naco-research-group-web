@@ -1,6 +1,6 @@
 ---
 title: MECHBench
-order: 10
+order: 14
 kind: benchmark
 description: |
   Black-box optimisation benchmarks from structural mechanics: crash box, three-point bending and crash tube problems.
