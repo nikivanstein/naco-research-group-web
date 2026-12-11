@@ -1,0 +1,11 @@
+{% comment %}
+Usage: {% include software-chips.html sw=software %}
+One line of labels: the kind of package (or "Prototype"), then the language.
+{% endcomment %}
+<span class="project-chips">
+    {% for k in site.software_kinds %}
+        {% if include.sw.kind == k.key %}<span class="project-chip project-chip--sw">{{ k.name }}</span>{% endif %}
+    {% endfor %}
+    {% if include.sw.status == "prototype" %}<span class="project-chip project-chip--proto">Prototype</span>{% endif %}
+    {% if include.sw.language %}<span class="project-chip">{{ include.sw.language }}</span>{% endif %}
+</span>

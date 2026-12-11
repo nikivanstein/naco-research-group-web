@@ -18,6 +18,7 @@ The {{ site.name }} (NaCo), formerly the Natural Computing Group, is part of the
 
 - [Home]({{ seo_url }}/): overview of the cluster and its research areas
 - [Research projects]({{ seo_url }}/research/): current and finished research projects
+- [Open software and data]({{ seo_url }}/software/): open-source packages, benchmarks and datasets
 - [People]({{ seo_url }}/people/): faculty, researchers, PhD candidates and alumni
 - [News]({{ seo_url }}/blog/): announcements and news
 - [Events]({{ seo_url }}/events/): workshops, special sessions and tutorials we organise
@@ -26,6 +27,12 @@ The {{ site.name }} (NaCo), formerly the Natural Computing Group, is part of the
 ## Research areas
 {% for area in site.research_areas %}
 - {{ area.name }}
+{%- endfor %}
+
+## Open software and data
+{% assign packages = site.software | sort: 'order' %}
+{%- for sw in packages %}
+- [{{ sw.title }}]({{ seo_url }}{{ sw.url }}): {{ sw.description | strip_newlines | strip }} Code: {{ sw.repo }}
 {%- endfor %}
 
 ## Current research projects

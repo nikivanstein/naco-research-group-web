@@ -1696,3 +1696,124 @@ a.person-tile:hover, a.person-tile:focus {
     .news-row__summary { -webkit-line-clamp: 2; }
     .news-year__label { margin-bottom: 0.5rem; }
 }
+
+/* Open software page: cards reuse .project-card with a logo tile on a soft
+   background in the package's colour instead of a photo. */
+.sw-intro {
+    margin-bottom: 1.5rem;
+
+    p { color: $muted; max-width: 75ch; }
+}
+
+.sw-logo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--sw-bg, $naco-tint);
+
+    img {
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        max-width: 72%;
+        max-height: 70%;
+        width: auto;
+        height: auto;
+    }
+}
+
+.sw-logo__initials {
+    font-family: $font-heading;
+    font-weight: 700;
+    font-size: 2.4rem;
+    color: $naco-navy;
+}
+
+.sw-logo--card {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-bottom: 1px solid #edf0eb;
+
+    img { transition: transform 0.3s ease; }
+}
+
+.sw-card:hover .sw-logo--card img { transform: scale(1.05); }
+
+.sw-card__meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: $muted;
+}
+
+.project-chip--sw { color: $naco-navy; }
+.project-chip--proto { color: #b45309; }
+
+.sw-page__head {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    align-items: center;
+    margin-bottom: 2rem;
+
+    h1 { margin: 0.25rem 0 0.5rem; }
+    .project-page__lead { margin-bottom: 1rem; }
+}
+
+@media (min-width: 768px) {
+    .sw-page__head { grid-template-columns: 200px minmax(0, 1fr); gap: 2rem; }
+}
+
+.sw-logo--page {
+    width: 200px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    border-radius: 16px;
+    border: 1px solid #e3e8e1;
+
+    img { max-width: 76%; max-height: 76%; }
+}
+
+.sw-install {
+    margin: 0;
+    padding: 0.6rem 0.75rem;
+    border-radius: 6px;
+    background: $naco-navy;
+    color: #e6ebff;
+    font-size: 0.85rem;
+    white-space: pre-wrap;
+    word-break: break-all;
+
+    code { color: inherit; }
+}
+
+.sw-papers {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+
+    li {
+        padding: 10px 14px;
+        border-left: 3px solid $naco-green;
+        background: $naco-tint;
+        border-radius: 0 6px 6px 0;
+    }
+
+    a { font-weight: 600; color: $naco-navy; }
+    span { display: block; font-size: 0.85rem; color: $muted; }
+}
+
+.sw-page__head .project-facts__links .btn-naco {
+    background: $naco-green;
+    color: #fff;
+
+    &:hover { background: $naco-green-dark; }
+}
+
+.sw-contrib-all { margin: 0.5rem 0 0; font-size: 0.85rem; }
+
+@media (prefers-reduced-motion: reduce) {
+    .sw-card:hover .sw-logo--card img { transform: none; }
+}

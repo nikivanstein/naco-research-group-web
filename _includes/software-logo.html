@@ -1,0 +1,13 @@
+{%- comment -%}
+Usage: {% include software-logo.html sw=software class="..." %}
+The package logo centred on a soft tile in the package's own colour
+(`logo_bg`), or the first letters of its name when there is no logo.
+{%- endcomment -%}
+{%- assign sw = include.sw -%}
+<span class="sw-logo {{ include.class }}" style="--sw-bg: {{ sw.logo_bg | default: '#f1f6ef' }}">
+    {%- if sw.logo -%}
+        <img src="{{ site.base }}{{ sw.logo }}" alt="{{ sw.title | escape }} logo" loading="lazy" decoding="async">
+    {%- else -%}
+        <span class="sw-logo__initials" aria-hidden="true">{{ sw.title | slice: 0, 2 }}</span>
+    {%- endif -%}
+</span>
