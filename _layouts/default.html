@@ -51,6 +51,9 @@
                             {% if item.title == 'Research' and page.layout == 'project' %}
                                 {% assign maybe-active = 'active' %}
                             {% endif %}
+                            {% if item.title == 'Software' and page.layout == 'software' %}
+                                {% assign maybe-active = 'active' %}
+                            {% endif %}
                             {% if item.title == 'News' and page.layout == 'post' %}
                                 {% assign maybe-active = 'active' %}
                             {% endif %}

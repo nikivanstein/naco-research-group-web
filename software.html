@@ -1,0 +1,64 @@
+---
+layout: default
+title: Open Software and Data
+notitle: true
+description: >-
+  Open-source software, benchmarks and datasets developed by the Natural
+  Computing Cluster: LLaMEA, BLADE, the IOHprofiler tools, BIAS, GSAreport and more.
+---
+
+{% comment %}
+Open software and datasets as cards with filter tabs per kind
+(site.software_kinds), sorted by `order`. Each card links to its page
+in the _software collection.
+{% endcomment %}
+{% assign packages = site.software | sort: 'order' %}
+
+<header class="sw-intro">
+    <h1>Open Software and Data</h1>
+    <p>We release the tools behind our research as open source: frameworks for
+    LLM-driven algorithm design, benchmarking platforms and problem suites, and
+    analysis and explainability tools. Everything is free to use; contributions
+    and issues are welcome on GitHub.</p>
+</header>
+
+<div class="project-filter" data-project-filter>
+    <div class="people-tabs__bar" role="group" aria-label="Filter by kind" hidden>
+        <button type="button" class="people-tabs__tab is-on" aria-pressed="true" data-topic="">All <span>{{ packages.size }}</span></button>
+        {% for k in site.software_kinds %}
+            {% assign n = packages | where: "kind", k.key | size %}
+            {% if n > 0 %}
+                <button type="button" class="people-tabs__tab" aria-pressed="false" data-topic="{{ k.key }}">{{ k.name }} <span>{{ n }}</span></button>
+            {% endif %}
+        {% endfor %}
+    </div>
+
+    <ul class="project-cards">
+        {% for sw in packages %}
+            {% include software-card.html sw=sw %}
+        {% endfor %}
+    </ul>
+</div>
+
+<script>
+(function () {
+    var root = document.querySelector('[data-project-filter]');
+    if (!root) return;
+    var bar = root.querySelector('[role="group"]');
+    var cards = root.querySelectorAll('.project-cards > li');
+    bar.hidden = false;
+    bar.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-topic]');
+        if (!b) return;
+        var topic = b.getAttribute('data-topic');
+        cards.forEach(function (li) {
+            li.hidden = topic !== '' && li.getAttribute('data-topics') !== topic;
+        });
+        bar.querySelectorAll('[data-topic]').forEach(function (x) {
+            var on = x === b;
+            x.classList.toggle('is-on', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+    });
+})();
+</script>

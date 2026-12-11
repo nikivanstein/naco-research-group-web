@@ -1,0 +1,103 @@
+---
+layout: default
+---
+
+{% comment %}
+Software page: logo, labels, title, lead and quick links; then the text with
+a facts panel (install, language, licence, links, NaCo contributors), the
+related papers, and the related research projects and other packages.
+{% endcomment %}
+
+<article class="project-page sw-page">
+    <header class="sw-page__head">
+        {% include software-logo.html sw=page class="sw-logo--page" %}
+        <div>
+            {% include software-chips.html sw=page %}
+            <h1>{{ page.title }}</h1>
+            {% if page.description %}
+                <p class="project-page__lead">{{ page.description | markdownify | strip_html | strip }}</p>
+            {% endif %}
+            <div class="project-facts__links">
+                {% if page.repo %}<a class="btn btn-naco btn-sm" href="{{ page.repo }}" target="_blank" rel="noopener">{% if page.repo_label %}{{ page.repo_label }}{% elsif page.repo contains "github.com" %}GitHub{% else %}Repository{% endif %} &nearr;</a>{% endif %}
+                {% if page.docs %}<a class="btn btn-naco-outline btn-sm" href="{{ page.docs }}" target="_blank" rel="noopener">Documentation &nearr;</a>{% endif %}
+                {% if page.website %}<a class="btn btn-naco-outline btn-sm" href="{{ page.website }}" target="_blank" rel="noopener">{{ page.website_label | default: "Website" }} &nearr;</a>{% endif %}
+                {% if page.pypi %}<a class="btn btn-naco-outline btn-sm" href="{{ page.pypi }}" target="_blank" rel="noopener">PyPI &nearr;</a>{% endif %}
+                {% if page.zenodo %}<a class="btn btn-naco-outline btn-sm" href="{{ page.zenodo }}" target="_blank" rel="noopener">Zenodo &nearr;</a>{% endif %}
+            </div>
+        </div>
+    </header>
+
+    <div class="project-page__grid">
+        <div class="project-page__body">
+            {{ content }}
+
+            {% if page.papers %}
+                <h2>How to cite / related papers</h2>
+                <ul class="sw-papers">
+                    {% for paper in page.papers %}
+                        <li>
+                            <a href="{{ paper.url }}" target="_blank" rel="noopener">{{ paper.title }}</a>
+                            {% if paper.venue %}<span>{{ paper.venue }}</span>{% endif %}
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% endif %}
+        </div>
+
+        <aside class="project-facts" aria-label="Package facts">
+            {% if page.install %}
+                <div>
+                    {% if page.kind == "dataset" %}
+                        <h2 class="project-facts__label">{{ page.install_label | default: "Download" }}</h2>
+                        <p class="sw-download"><a href="{{ page.install }}" target="_blank" rel="noopener">{{ page.install | remove: "https://" }} &nearr;</a></p>
+                    {% else %}
+                        <h2 class="project-facts__label">Get started</h2>
+                        <pre class="sw-install"><code>{{ page.install | escape }}</code></pre>
+                    {% endif %}
+                </div>
+            {% endif %}
+
+            <dl>
+                {% if page.language %}<div><dt>Language</dt><dd>{{ page.language }}</dd></div>{% endif %}
+                {% if page.license %}<div><dt>Licence</dt><dd>{{ page.license }}</dd></div>{% endif %}
+                {% if page.status == "prototype" %}<div><dt>Status</dt><dd>Research prototype</dd></div>{% endif %}
+            </dl>
+
+            {% if page.people %}
+                <div>
+                    <h2 class="project-facts__label">NaCo contributors &middot; {{ page.people.size }}</h2>
+                    {% include team-list.html people=page.people %}
+                    {% if page.repo contains "github.com" %}
+                        <p class="sw-contrib-all"><a href="{{ page.repo }}/graphs/contributors" target="_blank" rel="noopener">All contributors on GitHub &nearr;</a></p>
+                    {% endif %}
+                </div>
+            {% endif %}
+        </aside>
+    </div>
+
+    {% if page.projects %}
+        <section class="project-page__related">
+            <h2>Related research</h2>
+            <ul class="project-cards project-cards--compact">
+                {% for project in site.projects %}
+                    {% if page.projects contains project.slug %}
+                        {% include project-card.html project=project compact=true %}
+                    {% endif %}
+                {% endfor %}
+            </ul>
+        </section>
+    {% endif %}
+
+    {% comment %} Other packages of the same kind, at most three. {% endcomment %}
+    {% assign others = site.software | sort: 'order' | where: "kind", page.kind | where_exp: "s", "s.url != page.url" %}
+    {% if others.size > 0 %}
+        <section class="project-page__related">
+            <h2>More {{ site.software_kinds | where: "key", page.kind | map: "name" | first | downcase }}</h2>
+            <ul class="project-cards project-cards--compact">
+                {% for sw in others limit: 3 %}
+                    {% include software-card.html sw=sw compact=true %}
+                {% endfor %}
+            </ul>
+        </section>
+    {% endif %}
+</article>
