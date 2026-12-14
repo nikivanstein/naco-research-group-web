@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="IOHanalyzer">
+  <rect x="18" y="18" width="124" height="98" rx="10" fill="#fff" stroke="#2b4c7e" stroke-width="5"/>
+  <path d="M18 36h124" stroke="#2b4c7e" stroke-width="4"/>
+  <circle cx="29" cy="27" r="3" fill="#f0892b"/><circle cx="39" cy="27" r="3" fill="#9bbb3c"/><circle cx="49" cy="27" r="3" fill="#2196f3"/>
+  <g fill="#2196f3" opacity=".8">
+    <rect x="32" y="82" width="12" height="24" rx="2"/>
+    <rect x="52" y="68" width="12" height="38" rx="2"/>
+    <rect x="72" y="74" width="12" height="32" rx="2"/>
+    <rect x="92" y="56" width="12" height="50" rx="2"/>
+    <rect x="112" y="48" width="12" height="58" rx="2"/>
+  </g>
+  <path d="M30 96 50 80l20 6 20-22 20-8 20-12" fill="none" stroke="#f0892b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="146" text-anchor="middle" textLength="132" lengthAdjust="spacingAndGlyphs" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" fill="#2b4c7e">IOH<tspan fill="#2196f3">analyzer</tspan></text>
+</svg>

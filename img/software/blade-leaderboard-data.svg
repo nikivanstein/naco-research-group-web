@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="BLADE leaderboard dataset">
+  <g fill="#1d2433">
+    <path d="M80 14c-14 12-20 26-14 42 2 5 6 9 12 12V24h4v44c6-3 10-7 12-12 6-16 0-30-14-42z"/>
+  </g>
+  <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round">
+    <path d="M77 34l-8-7M77 46l-10-8M83 34l8-7M83 46l10-8"/>
+  </g>
+  <rect x="58" y="78" width="44" height="62" rx="3" fill="#7c5cff"/>
+  <rect x="14" y="96" width="44" height="44" rx="3" fill="#a996ff"/>
+  <rect x="102" y="110" width="44" height="30" rx="3" fill="#cfc4ff"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="20" fill="#fff" text-anchor="middle">
+    <text x="80" y="104">1</text><text x="36" y="122">2</text><text x="124" y="132">3</text>
+  </g>
+  <path d="M10 146h140" stroke="#1d2433" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="IOHexperimenter">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 22v100h108" stroke="#2b4c7e" stroke-width="5"/>
+    <path d="M30 70h104" stroke="#2b4c7e" stroke-width="2" stroke-dasharray="5 5" opacity=".45"/>
+    <path d="M34 28c10 30 18 52 40 60s38 10 58 11" stroke="#f0892b" stroke-width="5"/>
+    <path d="M34 28c6 34 14 52 30 58s30 6 68 6" stroke="#9bbb3c" stroke-width="5"/>
+    <path d="M34 28c4 38 10 58 26 64s36 6 72 6" stroke="#2196f3" stroke-width="5" transform="translate(0 6)"/>
+  </g>
+  <text x="80" y="146" text-anchor="middle" textLength="132" lengthAdjust="spacingAndGlyphs" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" fill="#2b4c7e">IOH<tspan fill="#f0892b">experimenter</tspan></text>
+</svg>

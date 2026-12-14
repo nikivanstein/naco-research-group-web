@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Modular CMA-ES">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1fb6e8"/>
+      <stop offset="1" stop-color="#9af2d8"/>
+    </linearGradient>
+  </defs>
+  <rect x="22" y="14" width="22" height="22" rx="4" fill="#123a6b"/>
+  <rect x="110" y="8" width="24" height="24" rx="5" fill="#33e0dc"/>
+  <rect x="104" y="118" width="22" height="22" rx="4" fill="#1a8fd8"/>
+  <ellipse cx="74" cy="84" rx="30" ry="60" transform="rotate(40 74 84)" fill="url(#g)" stroke="#164a7a" stroke-width="6"/>
+  <g fill="#164a7a">
+    <circle cx="98" cy="54" r="4"/><circle cx="85" cy="64" r="4"/><circle cx="72" cy="76" r="4"/>
+    <circle cx="92" cy="74" r="4"/><circle cx="78" cy="90" r="4"/><circle cx="62" cy="96" r="4"/>
+    <circle cx="88" cy="96" r="4"/><circle cx="70" cy="108" r="4"/><circle cx="52" cy="116" r="4"/>
+  </g>
+</svg>

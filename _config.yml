@@ -56,6 +56,17 @@ research_areas:
   - key: moo
     name: Multi-objective
 
+# Kinds of open software and data, used as `kind:` in _software to label and filter.
+software_kinds:
+  - key: library
+    name: Frameworks & libraries
+  - key: benchmark
+    name: Benchmarks
+  - key: tool
+    name: Analysis tools
+  - key: dataset
+    name: Datasets
+
 event_types:
   - key: conference
     name: Conferences
@@ -75,6 +86,8 @@ collections:
     output: true
   events:
     output: true
+  software:
+    output: true
 
 # Navigation bar links.
 navigation:
@@ -84,6 +97,8 @@ navigation:
     link: /#people
   - title: Research
     link: /research/
+  - title: Software
+    link: /software/
   - title: News
     link: /blog/
   - title: Events
@@ -117,6 +132,8 @@ plugins:
 defaults:
   - scope: {path: "google2b002e9ddf97360a.html"}
     values: {sitemap: false}
+  - scope: {path: "", type: "software"}
+    values: {layout: software, notitle: true}
 
 compress_images:
   images_path: "/img/**/*.{gif,png,jpg,jpeg,svg}"

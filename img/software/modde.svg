@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Modular Differential Evolution">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10z" fill="#e0662b"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2f6fbd"/></marker>
+  </defs>
+  <g fill="#9fb3cc"><circle cx="128" cy="60" r="5"/><circle cx="40" cy="20" r="5"/><circle cx="140" cy="102" r="5"/><circle cx="22" cy="70" r="5"/></g>
+  <path d="M58 30 104 46" stroke="#2f6fbd" stroke-width="5" stroke-dasharray="7 6" fill="none" marker-end="url(#b)"/>
+  <path d="M34 92 80 108" stroke="#e0662b" stroke-width="6" fill="none" marker-end="url(#a)"/>
+  <g fill="#1e2d4a"><circle cx="56" cy="29" r="8"/><circle cx="108" cy="47" r="8"/><circle cx="32" cy="91" r="8"/></g>
+  <circle cx="88" cy="111" r="11" fill="#e0662b"/>
+  <g stroke-width="3">
+    <rect x="16" y="130" width="28" height="18" rx="4" fill="#dfe8f5" stroke="#2f6fbd"/>
+    <rect x="50" y="130" width="28" height="18" rx="4" fill="#fbe0d2" stroke="#e0662b"/>
+    <rect x="84" y="130" width="28" height="18" rx="4" fill="#dfe8f5" stroke="#2f6fbd"/>
+    <rect x="118" y="130" width="28" height="18" rx="4" fill="#dfe8f5" stroke="#2f6fbd"/>
+  </g>
+</svg>
