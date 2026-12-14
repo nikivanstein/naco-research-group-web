@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="PyOCRP">
+  <path d="M18 14h124" stroke="#25324a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="96" y="10" width="20" height="10" rx="2" fill="#25324a"/>
+  <path d="M106 20v22" stroke="#25324a" stroke-width="3"/>
+  <path d="M94 46l12-6 12 6" fill="none" stroke="#25324a" stroke-width="3" stroke-linejoin="round"/>
+  <g stroke="#25324a" stroke-width="2.5">
+    <rect x="88" y="46" width="36" height="20" rx="2" fill="#f0892b"/>
+    <rect x="16" y="120" width="36" height="20" rx="2" fill="#2f6fbd"/>
+    <rect x="16" y="100" width="36" height="20" rx="2" fill="#3aa79a"/>
+    <rect x="16" y="80" width="36" height="20" rx="2" fill="#e5534b"/>
+    <rect x="62" y="120" width="36" height="20" rx="2" fill="#3aa79a"/>
+    <rect x="62" y="100" width="36" height="20" rx="2" fill="#f2c14e"/>
+    <rect x="108" y="120" width="36" height="20" rx="2" fill="#2f6fbd"/>
+  </g>
+  <g stroke="#fff" stroke-opacity=".55" stroke-width="2">
+    <path d="M97 50v12M106 50v12M115 50v12M25 124v12M34 124v12M43 124v12M25 104v12M34 104v12M43 104v12M25 84v12M34 84v12M43 84v12M71 124v12M80 124v12M89 124v12M71 104v12M80 104v12M89 104v12M117 124v12M126 124v12M135 124v12"/>
+  </g>
+  <path d="M106 72c0 18-10 26-26 26" fill="none" stroke="#25324a" stroke-width="3" stroke-dasharray="5 5"/>
+  <path d="M86 92l-8 6 9 4" fill="none" stroke="#25324a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 146h140" stroke="#25324a" stroke-width="4" stroke-linecap="round"/>
+</svg>
