@@ -10,8 +10,9 @@ built from the front matter. Front matter used:
   eventdate, enddate, location, venue, pending, largeimage, type_label,
   price, currency (optional; only used for the structured-data offer),
   links: {website, submit, cfp, program, ...}
-  submit_deadline (optional; the "Submit a paper" button is hidden after this
-    date, otherwise after the event ends)
+  submit_deadline (optional; the "Submit a paper" button stays up through the
+    day after this date, since deadlines are usually Anywhere on Earth, and
+    otherwise until the event ends)
   dates: [{label, date}]
   people: [usernames from _data/people.yml]
 {% endcomment %}
@@ -19,7 +20,12 @@ built from the front matter. Front matter used:
 {% assign now = site.time | date: "%Y-%m-%d" %}
 {% assign start = page.eventdate | date: "%Y-%m-%d" %}
 {% assign last = page.enddate | default: page.eventdate | date: "%Y-%m-%d" %}
-{% assign submit_until = page.submit_deadline | default: last | date: "%Y-%m-%d" %}
+{% if page.submit_deadline %}
+    {% comment %}+36 h from midnight lands on the next day whatever the time zone or DST.{% endcomment %}
+    {% assign submit_until = page.submit_deadline | date: "%Y-%m-%d" | date: "%s" | plus: 129600 | date: "%Y-%m-%d" %}
+{% else %}
+    {% assign submit_until = last %}
+{% endif %}
 {% capture type_label %}{% include event-type.html event=page %}{% endcapture %}
 
 <article class="project-page event-page">
