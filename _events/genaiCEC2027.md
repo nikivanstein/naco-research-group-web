@@ -27,6 +27,7 @@ header:
 links:
   website: https://ieeecec.org/2027/
   submit: https://edas.info/N35695
+submit_deadline: 2027-02-28
 dates:
   - {label: "Full paper submission", date: 2027-02-28}
   - {label: "Short paper submission", date: 2027-03-15}
