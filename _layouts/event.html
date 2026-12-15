@@ -10,6 +10,9 @@ built from the front matter. Front matter used:
   eventdate, enddate, location, venue, pending, largeimage, type_label,
   price, currency (optional; only used for the structured-data offer),
   links: {website, submit, cfp, program, ...}
+  submit_deadline (optional; the "Submit a paper" button stays up through the
+    day after this date, since deadlines are usually Anywhere on Earth, and
+    otherwise until the event ends)
   dates: [{label, date}]
   people: [usernames from _data/people.yml]
 {% endcomment %}
@@ -17,6 +20,12 @@ built from the front matter. Front matter used:
 {% assign now = site.time | date: "%Y-%m-%d" %}
 {% assign start = page.eventdate | date: "%Y-%m-%d" %}
 {% assign last = page.enddate | default: page.eventdate | date: "%Y-%m-%d" %}
+{% if page.submit_deadline %}
+    {% comment %}+36 h from midnight lands on the next day whatever the time zone or DST.{% endcomment %}
+    {% assign submit_until = page.submit_deadline | date: "%Y-%m-%d" | date: "%s" | plus: 129600 | date: "%Y-%m-%d" %}
+{% else %}
+    {% assign submit_until = last %}
+{% endif %}
 {% capture type_label %}{% include event-type.html event=page %}{% endcapture %}
 
 <article class="project-page event-page">
@@ -76,7 +85,7 @@ built from the front matter. Front matter used:
             {% if page.links %}
                 <div class="project-facts__links">
                     {% for link in page.links %}
-                        {% if link[0] == "submit" and last < now %}{% continue %}{% endif %}
+                        {% if link[0] == "submit" and submit_until < now %}{% continue %}{% endif %}
                         {% case link[0] %}
                             {% when "website" %}{% assign label = "Official website" %}
                             {% when "submit" %}{% assign label = "Submit a paper" %}
@@ -84,7 +93,7 @@ built from the front matter. Front matter used:
                             {% when "program" %}{% assign label = "Programme" %}
                             {% else %}{% assign label = link[0] | capitalize %}
                         {% endcase %}
-                        <a class="btn btn-naco-outline btn-sm" href="{{ link[1] }}" target="_blank" rel="noopener">{{ label }} &nearr;</a>
+                        <a class="btn btn-naco-outline btn-sm" href="{{ link[1] }}" target="_blank" rel="noopener"{% if link[0] == "submit" %} data-until="{{ submit_until }}"{% endif %}>{{ label }} &nearr;</a>
                     {% endfor %}
                 </div>
             {% endif %}
@@ -117,7 +126,8 @@ built from the front matter. Front matter used:
 
 <script>
 /* Re-mark past dates in the browser, so the list stays right between builds,
-   and highlight the next upcoming deadline. */
+   highlight the next upcoming deadline, and hide the submit button once its
+   deadline has passed. */
 (function () {
     var today = new Date().toISOString().slice(0, 10), next = null;
     document.querySelectorAll('.event-dates li[data-date]').forEach(function (li) {
@@ -126,5 +136,8 @@ built from the front matter. Front matter used:
         if (!past && !next) next = li;
     });
     if (next) next.classList.add('is-next');
+    document.querySelectorAll('[data-until]').forEach(function (a) {
+        if (a.getAttribute('data-until') < today) a.hidden = true;
+    });
 })();
 </script>

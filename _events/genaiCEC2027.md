@@ -3,7 +3,6 @@ title: "Real-World Applications of Generative AI and EC at CEC 2027"
 status: active
 type: workshop
 type_label: "Special session"
-pending: true
 
 notitle: false
 
@@ -27,6 +26,8 @@ header:
     og_image: events/genai-cec2027.png
 links:
   website: https://ieeecec.org/2027/
+  submit: https://edas.info/N35695
+submit_deadline: 2027-02-28
 dates:
   - {label: "Full paper submission", date: 2027-02-28}
   - {label: "Short paper submission", date: 2027-03-15}
@@ -34,10 +35,10 @@ dates:
   - {label: "Final paper submission and early registration", date: 2027-05-01}
   - {label: "IEEE CEC 2027", date: 2027-07-25}
 dates_note: "Dates from the IEEE CEC 2027 website; no extensions for paper submission."
-last-updated: 2026-11-13
+last-updated: 2026-12-15
 ---
 
-We have proposed the special session **Real-World Applications of Combining Generative AI and Evolutionary Computation** at [IEEE CEC 2027](https://ieeecec.org/2027/), 25–28 July 2027 in Edinburgh, Scotland.
+We are excited to announce that our special session **Real-World Applications of Combining Generative AI and Evolutionary Computation** has been accepted at [IEEE CEC 2027](https://ieeecec.org/2027/), 25–28 July 2027 in Edinburgh, Scotland, UK. We invite submissions of full papers (deadline 28 February 2027) and short papers (deadline 15 March 2027) through the [IEEE CEC 2027 submission system](https://edas.info/N35695); select this special session when submitting.
 
 Real-world optimisation problems seldom match the textbook setting of evolutionary computation (EC). Generative AI and large language models (LLMs) map heterogeneous inputs, such as requirement texts, sketches, code, CAD and simulation files, and tabular data, to candidate solutions, objective estimates and optimiser components. This session brings together work that applies LLM-driven EC, and related generative-AI-aided optimisation, to real-world problems, and asks what works, what does not, and why.
 
