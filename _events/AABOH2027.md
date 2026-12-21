@@ -2,7 +2,6 @@
 title: "AABOH Workshop at GECCO 2027"
 status: active
 type: workshop
-pending: true
 
 notitle: false
 
@@ -27,11 +26,11 @@ header:
     og_image: events/aaboh2027.png
 links:
   website: https://aaboh.nl/
-dates_note: "Submission deadlines will be announced once the workshop is accepted."
-last-updated: 2026-11-24
+dates_note: "The workshop paper submission deadline will be in April 2027; exact dates follow once GECCO announces them."
+last-updated: 2026-12-21
 ---
 
-We have proposed the **7th AABOH Workshop** at [GECCO 2027](https://gecco-2027.sigevo.org/), 12–16 July 2027 in Kraków, Poland. The workshop explores the analysis of **algorithm behaviour** of **optimisation heuristics**.
+We are excited to announce that the **7th AABOH Workshop** has been accepted at [GECCO 2027](https://gecco-2027.sigevo.org/), 12–16 July 2027 in Kraków, Poland. The workshop explores the analysis of **algorithm behaviour** of **optimisation heuristics**. It is held on-site, and the paper submission deadline will be in April 2027; we will announce the exact dates and the submission link here.
 
 ## Analysing algorithmic behaviour of optimisation heuristics
 
@@ -53,7 +52,7 @@ We encourage submissions exploiting carefully designed experiments or data-heavy
 - secondary benchmarking,
 - anytime performance.
 
-If the workshop is accepted, all accepted papers will be included in the ACM Proceedings of the Genetic and Evolutionary Computation Conference (GECCO '27) Companion Volume.
+All accepted papers will be included in the ACM Proceedings of the Genetic and Evolutionary Computation Conference (GECCO '27) Companion Volume.
 
 ### Previous Editions
 
