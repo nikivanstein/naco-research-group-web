@@ -2,7 +2,6 @@
 title: "LLMfwEC Workshop at GECCO 2027"
 status: active
 type: workshop
-pending: true
 
 notitle: false
 
@@ -24,11 +23,11 @@ header:
     og_image: events/llmfwec2027.png
 links:
   website: https://gecco-2027.sigevo.org/
-dates_note: "Submission deadlines will be announced once the workshop is accepted."
-last-updated: 2026-11-13
+dates_note: "The workshop paper submission deadline will be in April 2027; exact dates follow once GECCO announces them."
+last-updated: 2026-12-21
 ---
 
-We have proposed the **3rd Workshop on Large Language Models for and with Evolutionary Computation (LLMfwEC)** at [GECCO 2027](https://gecco-2027.sigevo.org/), 12–16 July 2027 in Kraków, Poland. This is the third edition of the workshop at GECCO.
+We are excited to announce that the **3rd Workshop on Large Language Models for and with Evolutionary Computation (LLMfwEC)** has been accepted at [GECCO 2027](https://gecco-2027.sigevo.org/), 12–16 July 2027 in Kraków, Poland. This is the third edition of the workshop at GECCO. The workshop is held on-site, and the paper submission deadline will be in April 2027; we will announce the exact dates and the submission link here.
 
 ## Large Language Models for and with Evolutionary Computation
 
@@ -56,7 +55,7 @@ Topics include, but are not limited to:
 
 ### Submissions
 
-We plan to accept two types of submissions:
+We accept two types of submissions:
 
 - **Full papers** (8 pages + references), presented as 10-minute pitches
 - **Extended abstracts** (up to 4 pages), presented as 5-minute pitches
