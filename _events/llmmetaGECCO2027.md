@@ -2,7 +2,6 @@
 title: "LLMs for Metaheuristic Design tutorial at GECCO 2027"
 status: active
 type: tutorial
-pending: true
 
 notitle: false
 
@@ -24,10 +23,10 @@ header:
     og_image: events/llmmeta-gecco2027.png
 links:
   website: https://gecco-2027.sigevo.org/
-last-updated: 2026-11-13
+last-updated: 2026-12-22
 ---
 
-We have proposed the tutorial **Large Language Models for Metaheuristic Design: From Evolutionary Program Search to Agentic Algorithm Discovery – Tools, Benchmarking, Explainability and Open Challenges** at [GECCO 2027](https://gecco-2027.sigevo.org/), 12–16 July 2027 in Kraków, Poland.
+We are excited to announce that our tutorial **Large Language Models for Metaheuristic Design: From Evolutionary Program Search to Agentic Algorithm Discovery – Tools, Benchmarking, Explainability and Open Challenges** has been accepted at [GECCO 2027](https://gecco-2027.sigevo.org/), 12–16 July 2027 in Kraków, Poland. The exact day and time slot will be announced in the GECCO programme.
 
 In only a few years, LLM-driven automated algorithm design (AAD) has grown from a handful of proof-of-concept studies into one of the most active research directions in evolutionary computation (EC). Systems such as FunSearch and AlphaEvolve have shown that evolutionary search over programs, with large language models (LLMs) acting as intelligent variation operators, can produce new results in mathematics, computer science and engineering. In parallel, open frameworks such as LLaMEA, EASE, EoH, ReEvo, MCTS-AHD, LLM4AD, OpenEvolve, ShinkaEvolve and CodeEvolve have made this paradigm accessible to the wider community. At the same time, the field is maturing: questions about computational cost, reproducibility, data contamination, overfitting to benchmark suites, and the scientific value and interpretability of the discovered algorithms have become as pressing as raw performance.
 
