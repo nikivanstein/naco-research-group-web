@@ -454,6 +454,10 @@ svg {
     .is-next { border-left-color: $naco-green; }
 }
 .event-dates__note { margin: 8px 0 0; font-size: 0.8rem; color: $muted; }
+/* Homepage partner banner (e.g. ECTA): full width, keeps its aspect ratio */
+.partners__banner { display: block; margin-top: 0.75rem; }
+.partners__banner img { display: block; width: 100%; height: auto; }
+
 /* "See all" link under a trimmed homepage section */
 .section-more {
     margin-top: 0.75rem;
