@@ -33,10 +33,14 @@ dates:
   - {label: "Camera ready (2nd stage)", date: 2027-09-06}
   - {label: "Conference", date: 2027-10-27}
 dates_note: "All deadlines are Anywhere on Earth."
-last-updated: 2026-11-13
+last-updated: 2026-12-28
 ---
 
 We are happy to announce **IJCCI 2027**, the 19th International Joint Conference on Computational Intelligence, held 27–29 October 2027 in Porto, Portugal. Niki van Stein is program (co-)chair of three of its conferences: **ECTA**, **EXPLAINS** and **AGENTICS**.
+
+The Natural Computing Cluster is also an academic partner of [ECTA 2027](https://ecta.scitevents.org/?y=2027).
+
+<a href="https://ecta.scitevents.org/?y=2027" target="_blank" rel="noopener"><img src="/img/partners/ecta2027-banner.png" alt="ECTA 2027, 19th International Conference on Evolutionary Computation Theory and Applications, Porto, Portugal, 27–29 October 2027. Sponsored by INSTICC." style="width:100%;height:auto" loading="lazy"></a>
 
 IJCCI brings together researchers, engineers and practitioners in fuzzy, evolutionary and neural computation, complemented by the transversal areas of explainable AI and agentic and generative AI. Speakers who cannot travel may present remotely (hybrid support).
 
